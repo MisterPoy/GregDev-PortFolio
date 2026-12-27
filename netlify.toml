@@ -1,0 +1,10 @@
+# L'ancien portfolio a déménagé : tout renvoie vers gregdev.tech.
+[build]
+  command = "echo Redirection vers gregdev.tech"
+  publish = "redirection"
+
+[[redirects]]
+  from = "/*"
+  to = "https://gregdev.tech/"
+  status = 301
+  force = true
